@@ -12,6 +12,10 @@
 Dariusz Skalski, Magdalena Prończuk, Kinga Łosińska, Petr Stastny, Adam Maszczyk, Adam Zajac. "Artificial neural network predictive models for optimizing the training process in race walking: a longitudinal observational study". *PeerJ* 14 (2026), article e21224.
 DOI: [10.7717/peerj.21224](https://doi.org/10.7717/peerj.21224) · Europe PMC: [PMC13200623](https://europepmc.org/article/PMC/PMC13200623)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The article has no data table of individual athletes. Two supplementary spreadsheets hold the individual values (transcribed in `PeerJ-2026-PMC13200623-10.7717--peerj.21224-race-walking-training-dataset.csv`):
@@ -347,7 +351,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The authors received no funding for this work."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
